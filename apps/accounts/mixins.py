@@ -648,6 +648,9 @@ class PortalSecurityMixin:
                     "faculty_type",
                     "centre",
                     "designation",
+                    "phone1",
+                    "phone2",
+                    "name",
                 ]:
                     if field in form.base_fields:
                         form.base_fields[field].disabled = True
